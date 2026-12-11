@@ -1,0 +1,187 @@
+<!-- Sandoval, Robin C. BSIT 3-1 -->
+<!-- Final Project - Portfolio -->
+<!-- HTML File -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robin C. Sandoval | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">RCS<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About Me</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home section" id="home" aria-labelledby="home-title">
+      <div class="container home-grid">
+        <div class="home-copy">
+          <p class="eyebrow">ASPIRING IT PROFESSIONAL</p>
+          <h1 id="home-title">Welcome to my <span>Portfolio Site!</span></h1>
+          <p class="home-intro">Hello! I am <strong>Robin C. Sandoval</strong>, an aspiring IT professional.</p>
+          <p class="home-note">Curious about technology, interested in learning, and always working toward becoming better.</p>
+          <a class="button button-primary" href="#about">Get to know me <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="profile-wrap">
+          <img class="profile-photo" src="images/Profile.png" alt="Robin C. Sandoval Profile">
+          <span class="profile-decoration decoration-one"></span>
+          <span class="profile-decoration decoration-two"></span>
+        </div>
+      </div>
+      <div class="home-bottom container"><span>BASED IN QUEZON CITY, PHILIPPINES</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Get to know <span>Robin.</span></h2>
+          <p class="section-lead">A quick introduction to my background, interests, and goals.</p>
+        </div>
+        <div class="about-grid">
+          <article class="info-card personal-card">
+            <div class="card-number">01 / PERSONAL</div>
+            <h3>Personal Background</h3>
+            <p>I am 20 years old and reside in Quezon City. I enjoy exploring new things, even when they may be challenging or overwhelming. I strive to continue learning, growing, and improving myself.</p>
+          </article>
+          <article class="info-card education-card">
+            <div class="card-number">02 / EDUCATION</div>
+            <h3>Educational Background</h3>
+            <ul class="timeline">
+              <li>
+                <span class="timeline-dot"></span>
+                <div><strong>Polytechnic University of the Philippines</strong><p>Third-year Bachelor of Science in Information Technology (BSIT) student</p></div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div><strong>Integrated Innovation and Hospitality Colleges</strong><p>Senior High School — Information and Communications Technology (ICT) strand</p></div>
+              </li>
+            </ul>
+          </article>
+          <article class="info-card hobbies-card">
+            <div class="card-number">03 / INTERESTS</div>
+            <h3>Hobbies &amp; Interests</h3>
+            <div class="interest-list">
+              <span>♫ Music</span><span>▣ Watching dramas</span>
+              <span>✎ Sketching</span><span>◇ Mobile gaming</span>
+            </div>
+          </article>
+          <article class="info-card goals-card">
+            <div class="card-number">04 / LOOKING AHEAD</div>
+            <h3>Goals &amp; Ambitions</h3>
+            <p>I want to learn more about emerging and interesting technologies, continue developing my technical and personal skills, and build a career in the information technology industry.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I'M LEARNING</p>
+          <h2 id="skills-title">My <span>Skills.</span></h2>
+          <p class="section-lead">A growing set of technical and personal skills that I continue to practice and improve.</p>
+        </div>
+        <div class="skills-layout">
+          <div class="skills-intro">
+            <h3>Learning one step at a time.</h3>
+            <p>These are some of the programming languages, tools, and personal skills I have encountered and developed through learning and practice.</p>
+            <p class="skills-note">Skill levels are not rated here; I believe there is always room to improve.</p>
+          </div>
+          <div class="skills-list" aria-label="List of skills">
+            <div class="skill-item"><span class="skill-index">01</span><span>HTML</span><span class="skill-type">Web</span></div>
+            <div class="skill-item"><span class="skill-index">02</span><span>CSS</span><span class="skill-type">Web</span></div>
+            <div class="skill-item"><span class="skill-index">03</span><span>JavaScript</span><span class="skill-type">Programming</span></div>
+            <div class="skill-item"><span class="skill-index">04</span><span>MySQL</span><span class="skill-type">Database</span></div>
+            <div class="skill-item"><span class="skill-index">05</span><span>PHP</span><span class="skill-type">Programming</span></div>
+            <div class="skill-item"><span class="skill-index">06</span><span>Java</span><span class="skill-type">Programming</span></div>
+            <div class="skill-item"><span class="skill-index">07</span><span>COBOL</span><span class="skill-type">Programming</span></div>
+            <div class="skill-item"><span class="skill-index">08</span><span>Listening Skills</span><span class="skill-type">Personal</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A FEW HIGHLIGHTS</p>
+          <h2 id="gallery-title">My <span>Gallery.</span></h2>
+          <p class="section-lead">A space for selected projects, school activities, and creative work.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/Certificate.jpg" alt="Networking Basics Certificate">
+            <figcaption><strong>Networking Basics Certificate</strong><span>A certificate from Cisco Networking Academy</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/Certificate (1).jpg" alt="Workato Foundations Level 1 Certificate">
+            <figcaption><strong>Workato Foundations Level 1 Certificate</strong><span>A certificate for completing Workato Foundations Level 1</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/Certificate (2).jpg" alt="Intro to Cloud Certificate">
+            <figcaption><strong>Introduction to Cloud Certificate</strong><span>A certificate for Introduction to Cloud in CognitiveClass.ai</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/Previous Act.jpg" alt="Media in HTML Activity">
+            <figcaption><strong>Media in HTML Activity</strong><span>A school activity in placing media in HTML site</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/Previous Act (1).jpg" alt="CSS Styling Activity">
+            <figcaption><strong>CSS Styling Activity</strong><span>A school activity in styling HTML elements</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/Previous Act (2).jpg" alt="PHP, Apache, and MySQL Activity">
+            <figcaption><strong>PHP, Apache, and MySQL Activity</strong><span>A school activity for a Student Record Management System, showcasing CRUD procedures</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img class="gallery-image" src="images/People.jpg" alt="Robin with classmates">
+            <figcaption><strong>Here's to more connections</strong><span>Picture with groupmates from a previous activity</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2 id="contact-title">Have something<br><span>to say?</span></h2>
+          <p>Feel free to leave a message using the form. I'd be happy to hear from you!</p>
+          <div class="contact-detail"><span class="contact-symbol">⌖ </span><span>Quezon City, Philippines</span></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          <button class="button button-primary submit-button" type="submit">Send Message <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home">RCS<span>.</span></a>
+      <p>Sandoval, Robin C. &nbsp; &nbsp; &nbsp; BSIT 3-1 &nbsp; &nbsp; &nbsp; 12-11-26</p>
+      <small>© <span id="year"></span> All rights reserved.</small>
+    </div>
+  </footer>
+</body>
+</html>
